@@ -1,18 +1,25 @@
 class Solution {
 public:
-    static bool cmp(pair<string, int>& a, pair<string, int>& b){
-        if(a.second==b.second) return a.first<b.first;
-        return a.second>b.second;
-    }
     vector<string> topKFrequent(vector<string>& words, int k) {
         unordered_map<string, int> freq;
+
         for(string word: words) freq[word]++;
-        vector<pair<string, int>> arr(freq.begin(), freq.end());
-        sort(arr.begin(), arr.end(), cmp);
+
+        vector<string> arr;
+
+        for(auto it: freq) arr.push_back(it.first);
+
+        sort(arr.begin(), arr.end(), 
+            [&](string a, string b){
+                if(freq[a]==freq[b]) return a<b;
+                return freq[a]>freq[b];
+            
+            }
+        );
+
         vector<string> res;
-        for(int i=0;i<k;i++){
-            res.push_back(arr[i].first);
-        }
+        for(int i=0;i<k;i++) res.push_back(arr[i]);
+
         return res;
     }
 };
