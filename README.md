@@ -815,6 +815,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/NaveenKumar3026/leetcode-solutions/tree/master/0204-count-primes) |
+| [1291-sequential-digits](https://github.com/NaveenKumar3026/leetcode-solutions/tree/master/1291-sequential-digits) |
 | [1534-count-good-triplets](https://github.com/NaveenKumar3026/leetcode-solutions/tree/master/1534-count-good-triplets) |
 | [1952-three-divisors](https://github.com/NaveenKumar3026/leetcode-solutions/tree/master/1952-three-divisors) |
 ## Number Theory
