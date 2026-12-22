@@ -287,6 +287,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0892-surface-area-of-3d-shapes](https://github.com/NaveenKumar3026/leetcode-solutions/tree/master/0892-surface-area-of-3d-shapes) |
 | [0932-beautiful-array](https://github.com/NaveenKumar3026/leetcode-solutions/tree/master/0932-beautiful-array) |
 | [0989-add-to-array-form-of-integer](https://github.com/NaveenKumar3026/leetcode-solutions/tree/master/0989-add-to-array-form-of-integer) |
+| [1025-divisor-game](https://github.com/NaveenKumar3026/leetcode-solutions/tree/master/1025-divisor-game) |
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/NaveenKumar3026/leetcode-solutions/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [1232-check-if-it-is-a-straight-line](https://github.com/NaveenKumar3026/leetcode-solutions/tree/master/1232-check-if-it-is-a-straight-line) |
 | [1248-count-number-of-nice-subarrays](https://github.com/NaveenKumar3026/leetcode-solutions/tree/master/1248-count-number-of-nice-subarrays) |
@@ -651,6 +652,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0877-stone-game](https://github.com/NaveenKumar3026/leetcode-solutions/tree/master/0877-stone-game) |
 | [0898-bitwise-ors-of-subarrays](https://github.com/NaveenKumar3026/leetcode-solutions/tree/master/0898-bitwise-ors-of-subarrays) |
 | [0978-longest-turbulent-subarray](https://github.com/NaveenKumar3026/leetcode-solutions/tree/master/0978-longest-turbulent-subarray) |
+| [1025-divisor-game](https://github.com/NaveenKumar3026/leetcode-solutions/tree/master/1025-divisor-game) |
 | [3388-count-beautiful-splits-in-an-array](https://github.com/NaveenKumar3026/leetcode-solutions/tree/master/3388-count-beautiful-splits-in-an-array) |
 ## Memoization
 |  |
@@ -953,6 +955,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0486-predict-the-winner](https://github.com/NaveenKumar3026/leetcode-solutions/tree/master/0486-predict-the-winner) |
 | [0877-stone-game](https://github.com/NaveenKumar3026/leetcode-solutions/tree/master/0877-stone-game) |
+| [1025-divisor-game](https://github.com/NaveenKumar3026/leetcode-solutions/tree/master/1025-divisor-game) |
 ## Rolling Hash
 |  |
 | ------- |
@@ -1082,4 +1085,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0518-coin-change-ii](https://github.com/NaveenKumar3026/leetcode-solutions/tree/master/0518-coin-change-ii) |
+## Brainteaser
+|  |
+| ------- |
+| [1025-divisor-game](https://github.com/NaveenKumar3026/leetcode-solutions/tree/master/1025-divisor-game) |
+## Impartial Game
+|  |
+| ------- |
+| [1025-divisor-game](https://github.com/NaveenKumar3026/leetcode-solutions/tree/master/1025-divisor-game) |
 <!---LeetCode Topics End-->
