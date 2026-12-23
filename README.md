@@ -301,6 +301,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/NaveenKumar3026/leetcode-solutions/tree/master/1523-count-odd-numbers-in-an-interval-range) |
 | [1952-three-divisors](https://github.com/NaveenKumar3026/leetcode-solutions/tree/master/1952-three-divisors) |
 | [2413-smallest-even-multiple](https://github.com/NaveenKumar3026/leetcode-solutions/tree/master/2413-smallest-even-multiple) |
+| [2443-sum-of-number-and-its-reverse](https://github.com/NaveenKumar3026/leetcode-solutions/tree/master/2443-sum-of-number-and-its-reverse) |
 ## Recursion
 |  |
 | ------- |
@@ -861,6 +862,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1291-sequential-digits](https://github.com/NaveenKumar3026/leetcode-solutions/tree/master/1291-sequential-digits) |
 | [1534-count-good-triplets](https://github.com/NaveenKumar3026/leetcode-solutions/tree/master/1534-count-good-triplets) |
 | [1952-three-divisors](https://github.com/NaveenKumar3026/leetcode-solutions/tree/master/1952-three-divisors) |
+| [2443-sum-of-number-and-its-reverse](https://github.com/NaveenKumar3026/leetcode-solutions/tree/master/2443-sum-of-number-and-its-reverse) |
 ## Number Theory
 |  |
 | ------- |
