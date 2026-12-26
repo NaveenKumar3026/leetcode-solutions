@@ -142,6 +142,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1253-reconstruct-a-2-row-binary-matrix](https://github.com/NaveenKumar3026/leetcode-solutions/tree/master/1253-reconstruct-a-2-row-binary-matrix) |
 | [1254-number-of-closed-islands](https://github.com/NaveenKumar3026/leetcode-solutions/tree/master/1254-number-of-closed-islands) |
 | [1266-minimum-time-visiting-all-points](https://github.com/NaveenKumar3026/leetcode-solutions/tree/master/1266-minimum-time-visiting-all-points) |
+| [1441-build-an-array-with-stack-operations](https://github.com/NaveenKumar3026/leetcode-solutions/tree/master/1441-build-an-array-with-stack-operations) |
 | [1470-shuffle-the-array](https://github.com/NaveenKumar3026/leetcode-solutions/tree/master/1470-shuffle-the-array) |
 | [1512-number-of-good-pairs](https://github.com/NaveenKumar3026/leetcode-solutions/tree/master/1512-number-of-good-pairs) |
 | [1534-count-good-triplets](https://github.com/NaveenKumar3026/leetcode-solutions/tree/master/1534-count-good-triplets) |
@@ -329,6 +330,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0682-baseball-game](https://github.com/NaveenKumar3026/leetcode-solutions/tree/master/0682-baseball-game) |
 | [0999-available-captures-for-rook](https://github.com/NaveenKumar3026/leetcode-solutions/tree/master/0999-available-captures-for-rook) |
 | [1094-car-pooling](https://github.com/NaveenKumar3026/leetcode-solutions/tree/master/1094-car-pooling) |
+| [1441-build-an-array-with-stack-operations](https://github.com/NaveenKumar3026/leetcode-solutions/tree/master/1441-build-an-array-with-stack-operations) |
 | [1518-water-bottles](https://github.com/NaveenKumar3026/leetcode-solutions/tree/master/1518-water-bottles) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/NaveenKumar3026/leetcode-solutions/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [1929-concatenation-of-array](https://github.com/NaveenKumar3026/leetcode-solutions/tree/master/1929-concatenation-of-array) |
@@ -696,6 +698,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0682-baseball-game](https://github.com/NaveenKumar3026/leetcode-solutions/tree/master/0682-baseball-game) |
 | [0739-daily-temperatures](https://github.com/NaveenKumar3026/leetcode-solutions/tree/master/0739-daily-temperatures) |
 | [0897-increasing-order-search-tree](https://github.com/NaveenKumar3026/leetcode-solutions/tree/master/0897-increasing-order-search-tree) |
+| [1441-build-an-array-with-stack-operations](https://github.com/NaveenKumar3026/leetcode-solutions/tree/master/1441-build-an-array-with-stack-operations) |
 ## Two Pointers
 |  |
 | ------- |
