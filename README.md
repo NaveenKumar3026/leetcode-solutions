@@ -131,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0904-fruit-into-baskets](https://github.com/NaveenKumar3026/leetcode-solutions/tree/master/0904-fruit-into-baskets) |
 | [0905-sort-array-by-parity](https://github.com/NaveenKumar3026/leetcode-solutions/tree/master/0905-sort-array-by-parity) |
 | [0909-snakes-and-ladders](https://github.com/NaveenKumar3026/leetcode-solutions/tree/master/0909-snakes-and-ladders) |
+| [0910-smallest-range-ii](https://github.com/NaveenKumar3026/leetcode-solutions/tree/master/0910-smallest-range-ii) |
 | [0923-3sum-with-multiplicity](https://github.com/NaveenKumar3026/leetcode-solutions/tree/master/0923-3sum-with-multiplicity) |
 | [0932-beautiful-array](https://github.com/NaveenKumar3026/leetcode-solutions/tree/master/0932-beautiful-array) |
 | [0941-valid-mountain-array](https://github.com/NaveenKumar3026/leetcode-solutions/tree/master/0941-valid-mountain-array) |
@@ -304,6 +305,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0812-largest-triangle-area](https://github.com/NaveenKumar3026/leetcode-solutions/tree/master/0812-largest-triangle-area) |
 | [0877-stone-game](https://github.com/NaveenKumar3026/leetcode-solutions/tree/master/0877-stone-game) |
 | [0892-surface-area-of-3d-shapes](https://github.com/NaveenKumar3026/leetcode-solutions/tree/master/0892-surface-area-of-3d-shapes) |
+| [0910-smallest-range-ii](https://github.com/NaveenKumar3026/leetcode-solutions/tree/master/0910-smallest-range-ii) |
 | [0932-beautiful-array](https://github.com/NaveenKumar3026/leetcode-solutions/tree/master/0932-beautiful-array) |
 | [0989-add-to-array-form-of-integer](https://github.com/NaveenKumar3026/leetcode-solutions/tree/master/0989-add-to-array-form-of-integer) |
 | [1025-divisor-game](https://github.com/NaveenKumar3026/leetcode-solutions/tree/master/1025-divisor-game) |
@@ -634,6 +636,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0881-boats-to-save-people](https://github.com/NaveenKumar3026/leetcode-solutions/tree/master/0881-boats-to-save-people) |
 | [0888-fair-candy-swap](https://github.com/NaveenKumar3026/leetcode-solutions/tree/master/0888-fair-candy-swap) |
 | [0905-sort-array-by-parity](https://github.com/NaveenKumar3026/leetcode-solutions/tree/master/0905-sort-array-by-parity) |
+| [0910-smallest-range-ii](https://github.com/NaveenKumar3026/leetcode-solutions/tree/master/0910-smallest-range-ii) |
 | [0923-3sum-with-multiplicity](https://github.com/NaveenKumar3026/leetcode-solutions/tree/master/0923-3sum-with-multiplicity) |
 | [1094-car-pooling](https://github.com/NaveenKumar3026/leetcode-solutions/tree/master/1094-car-pooling) |
 | [1451-rearrange-words-in-a-sentence](https://github.com/NaveenKumar3026/leetcode-solutions/tree/master/1451-rearrange-words-in-a-sentence) |
@@ -858,6 +861,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0769-max-chunks-to-make-sorted](https://github.com/NaveenKumar3026/leetcode-solutions/tree/master/0769-max-chunks-to-make-sorted) |
 | [0860-lemonade-change](https://github.com/NaveenKumar3026/leetcode-solutions/tree/master/0860-lemonade-change) |
 | [0881-boats-to-save-people](https://github.com/NaveenKumar3026/leetcode-solutions/tree/master/0881-boats-to-save-people) |
+| [0910-smallest-range-ii](https://github.com/NaveenKumar3026/leetcode-solutions/tree/master/0910-smallest-range-ii) |
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/NaveenKumar3026/leetcode-solutions/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [1221-split-a-string-in-balanced-strings](https://github.com/NaveenKumar3026/leetcode-solutions/tree/master/1221-split-a-string-in-balanced-strings) |
 | [1253-reconstruct-a-2-row-binary-matrix](https://github.com/NaveenKumar3026/leetcode-solutions/tree/master/1253-reconstruct-a-2-row-binary-matrix) |
