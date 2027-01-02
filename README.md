@@ -120,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0812-largest-triangle-area](https://github.com/NaveenKumar3026/leetcode-solutions/tree/master/0812-largest-triangle-area) |
 | [0819-most-common-word](https://github.com/NaveenKumar3026/leetcode-solutions/tree/master/0819-most-common-word) |
 | [0821-shortest-distance-to-a-character](https://github.com/NaveenKumar3026/leetcode-solutions/tree/master/0821-shortest-distance-to-a-character) |
+| [0845-longest-mountain-in-array](https://github.com/NaveenKumar3026/leetcode-solutions/tree/master/0845-longest-mountain-in-array) |
 | [0860-lemonade-change](https://github.com/NaveenKumar3026/leetcode-solutions/tree/master/0860-lemonade-change) |
 | [0877-stone-game](https://github.com/NaveenKumar3026/leetcode-solutions/tree/master/0877-stone-game) |
 | [0881-boats-to-save-people](https://github.com/NaveenKumar3026/leetcode-solutions/tree/master/0881-boats-to-save-people) |
@@ -699,6 +700,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0526-beautiful-arrangement](https://github.com/NaveenKumar3026/leetcode-solutions/tree/master/0526-beautiful-arrangement) |
 | [0746-min-cost-climbing-stairs](https://github.com/NaveenKumar3026/leetcode-solutions/tree/master/0746-min-cost-climbing-stairs) |
 | [0788-rotated-digits](https://github.com/NaveenKumar3026/leetcode-solutions/tree/master/0788-rotated-digits) |
+| [0845-longest-mountain-in-array](https://github.com/NaveenKumar3026/leetcode-solutions/tree/master/0845-longest-mountain-in-array) |
 | [0877-stone-game](https://github.com/NaveenKumar3026/leetcode-solutions/tree/master/0877-stone-game) |
 | [0894-all-possible-full-binary-trees](https://github.com/NaveenKumar3026/leetcode-solutions/tree/master/0894-all-possible-full-binary-trees) |
 | [0898-bitwise-ors-of-subarrays](https://github.com/NaveenKumar3026/leetcode-solutions/tree/master/0898-bitwise-ors-of-subarrays) |
@@ -755,6 +757,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0680-valid-palindrome-ii](https://github.com/NaveenKumar3026/leetcode-solutions/tree/master/0680-valid-palindrome-ii) |
 | [0696-count-binary-substrings](https://github.com/NaveenKumar3026/leetcode-solutions/tree/master/0696-count-binary-substrings) |
 | [0821-shortest-distance-to-a-character](https://github.com/NaveenKumar3026/leetcode-solutions/tree/master/0821-shortest-distance-to-a-character) |
+| [0845-longest-mountain-in-array](https://github.com/NaveenKumar3026/leetcode-solutions/tree/master/0845-longest-mountain-in-array) |
 | [0881-boats-to-save-people](https://github.com/NaveenKumar3026/leetcode-solutions/tree/master/0881-boats-to-save-people) |
 | [0905-sort-array-by-parity](https://github.com/NaveenKumar3026/leetcode-solutions/tree/master/0905-sort-array-by-parity) |
 | [0923-3sum-with-multiplicity](https://github.com/NaveenKumar3026/leetcode-solutions/tree/master/0923-3sum-with-multiplicity) |
@@ -914,6 +917,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/NaveenKumar3026/leetcode-solutions/tree/master/0204-count-primes) |
+| [0845-longest-mountain-in-array](https://github.com/NaveenKumar3026/leetcode-solutions/tree/master/0845-longest-mountain-in-array) |
 | [1291-sequential-digits](https://github.com/NaveenKumar3026/leetcode-solutions/tree/master/1291-sequential-digits) |
 | [1534-count-good-triplets](https://github.com/NaveenKumar3026/leetcode-solutions/tree/master/1534-count-good-triplets) |
 | [1952-three-divisors](https://github.com/NaveenKumar3026/leetcode-solutions/tree/master/1952-three-divisors) |
